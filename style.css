@@ -1,0 +1,94 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* my common classes */
+.container {
+    max-width: 1350px;
+    margin: auto;
+}
+
+/* header styles */
+.my-btn {
+    border-radius: 8px;
+    padding: 5px;
+    font-weight: 600;
+    border: 1px solid #006A50;
+    color: #006A50;
+    background-color: white;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0px;
+}
+
+header {
+    background-color: rgba(245, 245, 245, 1);
+}
+
+/* hero section styles */
+.hero-parent {
+    /* Frame 2 */
+    /* width: 1600px;
+    height: 100px; */
+    /* Auto layout */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 160px 24px 160px;
+    background: rgba(198, 228, 214, 1);
+}
+
+.hero-parent h2 {
+    color: rgba(14, 14, 14, 0.5);
+    /* font-family: Fira Sans; */
+    font-style: Medium;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 29px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.hero-parent p {
+    color: rgba(14, 14, 14, 1);
+
+    /* font-family: Fira Sans; */
+    font-style: Bold;
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 67px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin: 20px 0px;
+}
+
+.my-btn2 {
+    color: rgba(255, 255, 255, 1);
+
+    /* font-family: Fira Sans; */
+    font-style: SemiBold;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: 0%;
+    text-align: left;
+    /* Frame 2 */
+    width: 270px;
+    height: 56px;
+    /* Auto layout */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 48;
+    padding: 17px 34px 17px 34px;
+    border-radius: 8px;
+    background: rgba(0, 106, 80, 1);
+
+}
